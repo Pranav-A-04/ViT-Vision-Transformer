@@ -1,0 +1,12 @@
+image_height: 28,
+image_width: 28,
+in_channels: 1,
+patch_height: 7,
+patch_width: 7,
+emb_dim: 64,
+n_transformer_blocks: 6,
+ff_hidden_dim: 128,
+n_heads: 8,
+n_classes: 10,
+ff_dropout: 0.1,
+patch_emb_dropout: 0.1
